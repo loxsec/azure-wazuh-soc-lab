@@ -1,0 +1,55 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:50:31+00:00
+Window (UTC): 2026-11-14T03:43:00 -> 2026-11-14T03:45:00
+Excluded rules: 86003
+Skipped: 0 malformed, 6811 outside window, 0 excluded-rule
+
+Total alerts: 186
+  Critical 2
+  High     0
+  Medium   2
+  Low      182
+
+Top rules:
+      70  rule 67027 (L3)  A process was created.
+      34  rule 92032 (L3)  Suspicious Windows cmd shell execution
+      29  rule 60137 (L3)  Windows User Logoff
+      16  rule 67028 (L3)  Special privileges assigned to new logon.
+      10  rule 60106 (L3)  Windows Logon Success
+       7  rule 92022 (L3)  Gathered user information from Remote Desktop Service sessions
+       4  rule 92033 (L3)  Discovery activity spawned via powershell execution
+       4  rule 92031 (L3)  Discovery activity executed
+       2  rule 92052 (L4)  Windows command prompt started by an abnormal process
+       2  rule 91819 (L4)  Powershell script searching filesystem
+       2  rule 100100 (L10)  Multiple PowerShell discovery/recon activities detected on the same host within 2 minutes - possible reconnaissance (T1033/T1082/T1087).
+       2  rule 92027 (L4)  Powershell process spawned powershell instance
+       2  rule 92213 (L15)  Executable file dropped in folder commonly used by malware
+       1  rule 5402 (L3)  Successful sudo to ROOT executed.
+       1  rule 5501 (L3)  PAM: Login session opened.
+
+Alerts per agent:
+     129  ws01
+      55  dc01
+       2  wazuh01
+
+Top source IPs:
+       6  fe80::b8e2:57bb:6a4f:f9ff
+       4  ::1
+
+Top users:
+      23  dc01$
+      17  socadmin
+       2  root
+       1  ws01$
+
+MITRE ATT&CK techniques:
+      42  T1087
+      36  T1059.003
+      16  T1484
+      11  T1078
+       7  T1033
+       6  T1059.001
+       2  T1083
+       2  T1592
+       2  T1105
+       1  T1548.003

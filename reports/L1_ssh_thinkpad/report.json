@@ -1,0 +1,191 @@
+{
+  "generated_utc": "2026-11-14T21:49:04+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-13.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-13T08:37:00",
+    "until": "2026-11-13T08:45:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 118,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 4705,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 117
+  },
+  "top_rules": [
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 35
+    },
+    {
+      "rule_id": "67027",
+      "level": 3,
+      "description": "A process was created.",
+      "count": 32
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 25
+    },
+    {
+      "rule_id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "count": 19
+    },
+    {
+      "rule_id": "60642",
+      "level": 3,
+      "description": "Software protection service scheduled successfully.",
+      "count": 3
+    },
+    {
+      "rule_id": "92052",
+      "level": 4,
+      "description": "Windows command prompt started by an abnormal process",
+      "count": 2
+    },
+    {
+      "rule_id": "5712",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system. Non existent user.",
+      "count": 1
+    },
+    {
+      "rule_id": "67028",
+      "level": 3,
+      "description": "Special privileges assigned to new logon.",
+      "count": 1
+    }
+  ],
+  "top_agents": [
+    [
+      "dc01",
+      79
+    ],
+    [
+      "wazuh01",
+      20
+    ],
+    [
+      "ws01",
+      19
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "<admin-ip>",
+      20
+    ],
+    [
+      "::1",
+      14
+    ],
+    [
+      "fe80::b8e2:57bb:6a4f:f9ff",
+      10
+    ]
+  ],
+  "top_users": [
+    [
+      "dc01$",
+      51
+    ],
+    [
+      "WS01$",
+      10
+    ],
+    [
+      "ws01$",
+      4
+    ],
+    [
+      "nouser1",
+      2
+    ],
+    [
+      "nouser2",
+      2
+    ],
+    [
+      "nouser3",
+      2
+    ],
+    [
+      "nouser4",
+      2
+    ],
+    [
+      "nouser5",
+      2
+    ],
+    [
+      "dc01$@ENTERPRISE.LOCAL",
+      2
+    ],
+    [
+      "nouser6",
+      1
+    ],
+    [
+      "nouser7",
+      1
+    ],
+    [
+      "nouser8",
+      1
+    ],
+    [
+      "nouser9",
+      1
+    ],
+    [
+      "nouser10",
+      1
+    ],
+    [
+      "nouser11",
+      1
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1078",
+      25
+    ],
+    [
+      "T1110.001",
+      19
+    ],
+    [
+      "T1021.004",
+      19
+    ],
+    [
+      "T1059.003",
+      2
+    ],
+    [
+      "T1110",
+      1
+    ],
+    [
+      "T1484",
+      1
+    ]
+  ]
+}

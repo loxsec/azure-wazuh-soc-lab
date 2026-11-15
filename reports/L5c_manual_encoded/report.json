@@ -1,0 +1,131 @@
+{
+  "generated_utc": "2026-11-15T06:15:52+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-15.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-15T05:43:00",
+    "until": "2026-11-15T05:45:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 21,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 1423,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 2,
+    "High": 1,
+    "Medium": 1,
+    "Low": 17
+  },
+  "top_rules": [
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 7
+    },
+    {
+      "rule_id": "67027",
+      "level": 3,
+      "description": "A process was created.",
+      "count": 6
+    },
+    {
+      "rule_id": "92213",
+      "level": 15,
+      "description": "Executable file dropped in folder commonly used by malware",
+      "count": 2
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 2
+    },
+    {
+      "rule_id": "91816",
+      "level": 4,
+      "description": "Powershell script querying system environment variables",
+      "count": 1
+    },
+    {
+      "rule_id": "100100",
+      "level": 10,
+      "description": "Multiple PowerShell discovery/recon activities detected on the same host within 2 minutes - possible host and account discovery (T1033/T1082/T1087).",
+      "count": 1
+    },
+    {
+      "rule_id": "92057",
+      "level": 12,
+      "description": "Powershell.exe spawned a powershell process which executed a base64 encoded command",
+      "count": 1
+    },
+    {
+      "rule_id": "92052",
+      "level": 4,
+      "description": "Windows command prompt started by an abnormal process",
+      "count": 1
+    }
+  ],
+  "top_agents": [
+    [
+      "ws01",
+      12
+    ],
+    [
+      "dc01",
+      9
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "::1",
+      2
+    ]
+  ],
+  "top_users": [
+    [
+      "dc01$",
+      6
+    ],
+    [
+      "WS01$",
+      3
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1105",
+      2
+    ],
+    [
+      "T1078",
+      2
+    ],
+    [
+      "T1082",
+      2
+    ],
+    [
+      "T1033",
+      1
+    ],
+    [
+      "T1087",
+      1
+    ],
+    [
+      "T1059.001",
+      1
+    ],
+    [
+      "T1059.003",
+      1
+    ]
+  ]
+}

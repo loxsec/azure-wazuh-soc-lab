@@ -1,0 +1,135 @@
+{
+  "generated_utc": "2026-11-14T21:49:17+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-13.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-13T09:21:00",
+    "until": "2026-11-13T09:22:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 22,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 4801,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 21
+  },
+  "top_rules": [
+    {
+      "rule_id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "count": 19
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 1
+    },
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 1
+    },
+    {
+      "rule_id": "5712",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system. Non existent user.",
+      "count": 1
+    }
+  ],
+  "top_agents": [
+    [
+      "wazuh01",
+      20
+    ],
+    [
+      "dc01",
+      2
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "<cloudshell-ip>",
+      20
+    ],
+    [
+      "::1",
+      1
+    ]
+  ],
+  "top_users": [
+    [
+      "dc01$",
+      2
+    ],
+    [
+      "attacker1",
+      2
+    ],
+    [
+      "attacker2",
+      2
+    ],
+    [
+      "attacker3",
+      2
+    ],
+    [
+      "attacker6",
+      2
+    ],
+    [
+      "attacker4",
+      2
+    ],
+    [
+      "attacker7",
+      2
+    ],
+    [
+      "attacker8",
+      2
+    ],
+    [
+      "attacker10",
+      2
+    ],
+    [
+      "attacker9",
+      2
+    ],
+    [
+      "attacker5",
+      2
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1110.001",
+      19
+    ],
+    [
+      "T1021.004",
+      19
+    ],
+    [
+      "T1078",
+      1
+    ],
+    [
+      "T1110",
+      1
+    ]
+  ]
+}

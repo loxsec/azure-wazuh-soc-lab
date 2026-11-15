@@ -1,0 +1,8 @@
+export/
+*.json.gz
+*.csv
+*.pem
+*.tar.gz
+.env
+__pycache__/
+*.pyc

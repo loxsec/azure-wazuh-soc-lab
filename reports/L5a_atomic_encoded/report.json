@@ -1,0 +1,185 @@
+{
+  "generated_utc": "2026-11-15T05:45:56+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-14.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-14T03:08:00",
+    "until": "2026-11-14T03:10:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 74,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 8057,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 24,
+    "High": 1,
+    "Medium": 0,
+    "Low": 49
+  },
+  "top_rules": [
+    {
+      "rule_id": "67027",
+      "level": 3,
+      "description": "A process was created.",
+      "count": 26
+    },
+    {
+      "rule_id": "92213",
+      "level": 15,
+      "description": "Executable file dropped in folder commonly used by malware",
+      "count": 24
+    },
+    {
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "count": 2
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 2
+    },
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 2
+    },
+    {
+      "rule_id": "92071",
+      "level": 12,
+      "description": "A powershell process created by WMI executed a base64 encoded command",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\UpdateAgent.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\dpx.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\Mitigation.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\UAOneSettings.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\wcp.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\TurboStack.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\ReserveManager.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\UpdateCompression.dll created in Windows root folder",
+      "count": 1
+    },
+    {
+      "rule_id": "92219",
+      "level": 6,
+      "description": "Possible DLL search order hijack by C:\\\\Windows\\\\SoftwareDistribution\\\\Download\\\\458f5bfaa769384206708d0a44b4b209\\\\Metadata\\\\WinREAgent.dll created in Windows root folder",
+      "count": 1
+    }
+  ],
+  "top_agents": [
+    [
+      "ws01",
+      52
+    ],
+    [
+      "dc01",
+      19
+    ],
+    [
+      "wazuh01",
+      3
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "::1",
+      2
+    ]
+  ],
+  "top_users": [
+    [
+      "dc01$",
+      4
+    ],
+    [
+      "root",
+      3
+    ],
+    [
+      "ws01$",
+      1
+    ],
+    [
+      "socadmin",
+      1
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1105",
+      24
+    ],
+    [
+      "T1574.001",
+      14
+    ],
+    [
+      "T1574.002",
+      14
+    ],
+    [
+      "T1059.001",
+      3
+    ],
+    [
+      "T1078",
+      3
+    ],
+    [
+      "T1047",
+      1
+    ],
+    [
+      "T1548.003",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "generated_utc": "2026-11-14T21:50:31+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-14.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-14T03:43:00",
+    "until": "2026-11-14T03:45:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 186,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 6811,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 2,
+    "High": 0,
+    "Medium": 2,
+    "Low": 182
+  },
+  "top_rules": [
+    {
+      "rule_id": "67027",
+      "level": 3,
+      "description": "A process was created.",
+      "count": 70
+    },
+    {
+      "rule_id": "92032",
+      "level": 3,
+      "description": "Suspicious Windows cmd shell execution",
+      "count": 34
+    },
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 29
+    },
+    {
+      "rule_id": "67028",
+      "level": 3,
+      "description": "Special privileges assigned to new logon.",
+      "count": 16
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 10
+    },
+    {
+      "rule_id": "92022",
+      "level": 3,
+      "description": "Gathered user information from Remote Desktop Service sessions",
+      "count": 7
+    },
+    {
+      "rule_id": "92033",
+      "level": 3,
+      "description": "Discovery activity spawned via powershell execution",
+      "count": 4
+    },
+    {
+      "rule_id": "92031",
+      "level": 3,
+      "description": "Discovery activity executed",
+      "count": 4
+    },
+    {
+      "rule_id": "92052",
+      "level": 4,
+      "description": "Windows command prompt started by an abnormal process",
+      "count": 2
+    },
+    {
+      "rule_id": "91819",
+      "level": 4,
+      "description": "Powershell script searching filesystem",
+      "count": 2
+    },
+    {
+      "rule_id": "100100",
+      "level": 10,
+      "description": "Multiple PowerShell discovery/recon activities detected on the same host within 2 minutes - possible reconnaissance (T1033/T1082/T1087).",
+      "count": 2
+    },
+    {
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "count": 2
+    },
+    {
+      "rule_id": "92213",
+      "level": 15,
+      "description": "Executable file dropped in folder commonly used by malware",
+      "count": 2
+    },
+    {
+      "rule_id": "5402",
+      "level": 3,
+      "description": "Successful sudo to ROOT executed.",
+      "count": 1
+    },
+    {
+      "rule_id": "5501",
+      "level": 3,
+      "description": "PAM: Login session opened.",
+      "count": 1
+    }
+  ],
+  "top_agents": [
+    [
+      "ws01",
+      129
+    ],
+    [
+      "dc01",
+      55
+    ],
+    [
+      "wazuh01",
+      2
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "fe80::b8e2:57bb:6a4f:f9ff",
+      6
+    ],
+    [
+      "::1",
+      4
+    ]
+  ],
+  "top_users": [
+    [
+      "dc01$",
+      23
+    ],
+    [
+      "socadmin",
+      17
+    ],
+    [
+      "root",
+      2
+    ],
+    [
+      "ws01$",
+      1
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1087",
+      42
+    ],
+    [
+      "T1059.003",
+      36
+    ],
+    [
+      "T1484",
+      16
+    ],
+    [
+      "T1078",
+      11
+    ],
+    [
+      "T1033",
+      7
+    ],
+    [
+      "T1059.001",
+      6
+    ],
+    [
+      "T1083",
+      2
+    ],
+    [
+      "T1592",
+      2
+    ],
+    [
+      "T1105",
+      2
+    ],
+    [
+      "T1548.003",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,51 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-15T05:45:56+00:00
+Window (UTC): 2026-11-14T03:08:00 -> 2026-11-14T03:10:00
+Excluded rules: 86003
+Skipped: 0 malformed, 8057 outside window, 0 excluded-rule
+
+Total alerts: 74
+  Critical 24
+  High     1
+  Medium   0
+  Low      49
+
+Top rules:
+      26  rule 67027 (L3)  A process was created.
+      24  rule 92213 (L15)  Executable file dropped in folder commonly used by malware
+       2  rule 92027 (L4)  Powershell process spawned powershell instance
+       2  rule 60106 (L3)  Windows Logon Success
+       2  rule 60137 (L3)  Windows User Logoff
+       1  rule 92071 (L12)  A powershell process created by WMI executed a base64 encoded command
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\UpdateAgent.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\dpx.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\Mitigation.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\UAOneSettings.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\wcp.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\TurboStack.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\ReserveManager.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\UpdateCompression.dll created in Windows root folder
+       1  rule 92219 (L6)  Possible DLL search order hijack by C:\\Windows\\SoftwareDistribution\\Download\\458f5bfaa769384206708d0a44b4b209\\Metadata\\WinREAgent.dll created in Windows root folder
+
+Alerts per agent:
+      52  ws01
+      19  dc01
+       3  wazuh01
+
+Top source IPs:
+       2  ::1
+
+Top users:
+       4  dc01$
+       3  root
+       1  ws01$
+       1  socadmin
+
+MITRE ATT&CK techniques:
+      24  T1105
+      14  T1574.001
+      14  T1574.002
+       3  T1059.001
+       3  T1078
+       1  T1047
+       1  T1548.003

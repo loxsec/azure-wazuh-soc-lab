@@ -1,0 +1,55 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:50:02+00:00
+Window (UTC): 2026-11-14T21:28:00 -> 2026-11-14T21:30:00
+Excluded rules: 86003
+Skipped: 0 malformed, 6858 outside window, 0 excluded-rule
+
+Total alerts: 133
+  Critical 1
+  High     4
+  Medium   11
+  Low      117
+
+Top rules:
+      44  rule 67027 (L3)  A process was created.
+      20  rule 60137 (L3)  Windows User Logoff
+      18  rule 92032 (L3)  Suspicious Windows cmd shell execution
+      11  rule 100100 (L10)  Multiple PowerShell discovery/recon activities detected on the same host within 2 minutes - possible host and account discovery (T1033/T1082/T1087).
+      10  rule 60106 (L3)  Windows Logon Success
+       8  rule 67028 (L3)  Special privileges assigned to new logon.
+       4  rule 91822 (L12)  Powershell script used "Invoke-command" cmdlet to execute sub script
+       4  rule 92022 (L3)  Gathered user information from Remote Desktop Service sessions
+       3  rule 91819 (L4)  Powershell script searching filesystem
+       2  rule 91816 (L4)  Powershell script querying system environment variables
+       2  rule 91820 (L4)  Powershell script recursively collected files from a filesystem search
+       2  rule 92033 (L3)  Discovery activity spawned via powershell execution
+       2  rule 92031 (L3)  Discovery activity executed
+       1  rule 92052 (L4)  Windows command prompt started by an abnormal process
+       1  rule 92027 (L4)  Powershell process spawned powershell instance
+
+Alerts per agent:
+      95  ws01
+      38  dc01
+
+Top source IPs:
+       6  fe80::b8e2:57bb:6a4f:f9ff
+       4  ::1
+
+Top users:
+      21  dc01$
+       8  socadmin
+       1  ws01$
+       1  LOCAL SERVICE
+       1  WS01$
+
+MITRE ATT&CK techniques:
+      33  T1087
+      19  T1059.003
+      15  T1033
+      13  T1082
+      10  T1078
+       8  T1484
+       7  T1059.001
+       5  T1083
+       2  T1119
+       1  T1105

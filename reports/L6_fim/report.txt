@@ -1,0 +1,39 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:50:45+00:00
+Window (UTC): 2026-11-14T20:48:00 -> 2026-11-14T20:50:00
+Excluded rules: 86003
+Skipped: 0 malformed, 6974 outside window, 0 excluded-rule
+
+Total alerts: 28
+  Critical 0
+  High     0
+  Medium   2
+  Low      26
+
+Top rules:
+      11  rule 60137 (L3)  Windows User Logoff
+      10  rule 60106 (L3)  Windows Logon Success
+       4  rule 67027 (L3)  A process was created.
+       1  rule 554 (L5)  File added to the system.
+       1  rule 550 (L7)  Integrity checksum changed.
+       1  rule 553 (L7)  File deleted.
+
+Alerts per agent:
+      21  dc01
+       4  ws01
+       3  wazuh01
+
+Top source IPs:
+       6  fe80::b8e2:57bb:6a4f:f9ff
+       4  ::1
+
+Top users:
+      21  dc01$
+       1  ws01$
+       1  LOCAL SERVICE
+
+MITRE ATT&CK techniques:
+      10  T1078
+       1  T1565.001
+       1  T1070.004
+       1  T1485

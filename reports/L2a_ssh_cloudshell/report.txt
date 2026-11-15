@@ -1,0 +1,44 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:49:17+00:00
+Window (UTC): 2026-11-13T09:21:00 -> 2026-11-13T09:22:00
+Excluded rules: 86003
+Skipped: 0 malformed, 4801 outside window, 0 excluded-rule
+
+Total alerts: 22
+  Critical 0
+  High     0
+  Medium   1
+  Low      21
+
+Top rules:
+      19  rule 5710 (L5)  sshd: Attempt to login using a non-existent user
+       1  rule 60106 (L3)  Windows Logon Success
+       1  rule 60137 (L3)  Windows User Logoff
+       1  rule 5712 (L10)  sshd: brute force trying to get access to the system. Non existent user.
+
+Alerts per agent:
+      20  wazuh01
+       2  dc01
+
+Top source IPs:
+      20  <cloudshell-ip>
+       1  ::1
+
+Top users:
+       2  dc01$
+       2  attacker1
+       2  attacker2
+       2  attacker3
+       2  attacker6
+       2  attacker4
+       2  attacker7
+       2  attacker8
+       2  attacker10
+       2  attacker9
+       2  attacker5
+
+MITRE ATT&CK techniques:
+      19  T1110.001
+      19  T1021.004
+       1  T1078
+       1  T1110

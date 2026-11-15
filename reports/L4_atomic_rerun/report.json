@@ -1,0 +1,201 @@
+{
+  "generated_utc": "2026-11-14T21:50:02+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-14.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-14T21:28:00",
+    "until": "2026-11-14T21:30:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 133,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 6858,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 1,
+    "High": 4,
+    "Medium": 11,
+    "Low": 117
+  },
+  "top_rules": [
+    {
+      "rule_id": "67027",
+      "level": 3,
+      "description": "A process was created.",
+      "count": 44
+    },
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 20
+    },
+    {
+      "rule_id": "92032",
+      "level": 3,
+      "description": "Suspicious Windows cmd shell execution",
+      "count": 18
+    },
+    {
+      "rule_id": "100100",
+      "level": 10,
+      "description": "Multiple PowerShell discovery/recon activities detected on the same host within 2 minutes - possible host and account discovery (T1033/T1082/T1087).",
+      "count": 11
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 10
+    },
+    {
+      "rule_id": "67028",
+      "level": 3,
+      "description": "Special privileges assigned to new logon.",
+      "count": 8
+    },
+    {
+      "rule_id": "91822",
+      "level": 12,
+      "description": "Powershell script used \"Invoke-command\" cmdlet to execute sub script",
+      "count": 4
+    },
+    {
+      "rule_id": "92022",
+      "level": 3,
+      "description": "Gathered user information from Remote Desktop Service sessions",
+      "count": 4
+    },
+    {
+      "rule_id": "91819",
+      "level": 4,
+      "description": "Powershell script searching filesystem",
+      "count": 3
+    },
+    {
+      "rule_id": "91816",
+      "level": 4,
+      "description": "Powershell script querying system environment variables",
+      "count": 2
+    },
+    {
+      "rule_id": "91820",
+      "level": 4,
+      "description": "Powershell script recursively collected files from a filesystem search",
+      "count": 2
+    },
+    {
+      "rule_id": "92033",
+      "level": 3,
+      "description": "Discovery activity spawned via powershell execution",
+      "count": 2
+    },
+    {
+      "rule_id": "92031",
+      "level": 3,
+      "description": "Discovery activity executed",
+      "count": 2
+    },
+    {
+      "rule_id": "92052",
+      "level": 4,
+      "description": "Windows command prompt started by an abnormal process",
+      "count": 1
+    },
+    {
+      "rule_id": "92027",
+      "level": 4,
+      "description": "Powershell process spawned powershell instance",
+      "count": 1
+    }
+  ],
+  "top_agents": [
+    [
+      "ws01",
+      95
+    ],
+    [
+      "dc01",
+      38
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "fe80::b8e2:57bb:6a4f:f9ff",
+      6
+    ],
+    [
+      "::1",
+      4
+    ]
+  ],
+  "top_users": [
+    [
+      "dc01$",
+      21
+    ],
+    [
+      "socadmin",
+      8
+    ],
+    [
+      "ws01$",
+      1
+    ],
+    [
+      "LOCAL SERVICE",
+      1
+    ],
+    [
+      "WS01$",
+      1
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1087",
+      33
+    ],
+    [
+      "T1059.003",
+      19
+    ],
+    [
+      "T1033",
+      15
+    ],
+    [
+      "T1082",
+      13
+    ],
+    [
+      "T1078",
+      10
+    ],
+    [
+      "T1484",
+      8
+    ],
+    [
+      "T1059.001",
+      7
+    ],
+    [
+      "T1083",
+      5
+    ],
+    [
+      "T1119",
+      2
+    ],
+    [
+      "T1105",
+      1
+    ]
+  ]
+}

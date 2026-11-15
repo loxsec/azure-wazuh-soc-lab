@@ -1,0 +1,39 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:49:46+00:00
+Window (UTC): 2026-11-14T21:19:00 -> 2026-11-14T21:21:00
+Excluded rules: 86003
+Skipped: 0 malformed, 6900 outside window, 0 excluded-rule
+
+Total alerts: 88
+  Critical 0
+  High     0
+  Medium   2
+  Low      86
+
+Top rules:
+      24  rule 67027 (L3)  A process was created.
+      20  rule 60104 (L5)  Windows audit failure event
+      20  rule 92037 (L3)  A net.exe connection to a remote resource was started by C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe
+      18  rule 60122 (L5)  Logon Failure - Unknown user or bad password
+       2  rule 60106 (L3)  Windows Logon Success
+       2  rule 60137 (L3)  Windows User Logoff
+       2  rule 60204 (L10)  Multiple Windows Logon Failures
+
+Alerts per agent:
+      44  ws01
+      44  dc01
+
+Top source IPs:
+      20  10.0.0.6
+       2  ::1
+
+Top users:
+      40  svc-test
+       4  dc01$
+       1  ws01$
+
+MITRE ATT&CK techniques:
+      20  T1567
+      18  T1531
+       2  T1078
+       2  T1110

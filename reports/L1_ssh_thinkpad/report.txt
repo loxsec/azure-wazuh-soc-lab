@@ -1,0 +1,56 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:49:04+00:00
+Window (UTC): 2026-11-13T08:37:00 -> 2026-11-13T08:45:00
+Excluded rules: 86003
+Skipped: 0 malformed, 4705 outside window, 0 excluded-rule
+
+Total alerts: 118
+  Critical 0
+  High     0
+  Medium   1
+  Low      117
+
+Top rules:
+      35  rule 60137 (L3)  Windows User Logoff
+      32  rule 67027 (L3)  A process was created.
+      25  rule 60106 (L3)  Windows Logon Success
+      19  rule 5710 (L5)  sshd: Attempt to login using a non-existent user
+       3  rule 60642 (L3)  Software protection service scheduled successfully.
+       2  rule 92052 (L4)  Windows command prompt started by an abnormal process
+       1  rule 5712 (L10)  sshd: brute force trying to get access to the system. Non existent user.
+       1  rule 67028 (L3)  Special privileges assigned to new logon.
+
+Alerts per agent:
+      79  dc01
+      20  wazuh01
+      19  ws01
+
+Top source IPs:
+      20  <admin-ip>
+      14  ::1
+      10  fe80::b8e2:57bb:6a4f:f9ff
+
+Top users:
+      51  dc01$
+      10  WS01$
+       4  ws01$
+       2  nouser1
+       2  nouser2
+       2  nouser3
+       2  nouser4
+       2  nouser5
+       2  dc01$@ENTERPRISE.LOCAL
+       1  nouser6
+       1  nouser7
+       1  nouser8
+       1  nouser9
+       1  nouser10
+       1  nouser11
+
+MITRE ATT&CK techniques:
+      25  T1078
+      19  T1110.001
+      19  T1021.004
+       2  T1059.003
+       1  T1110
+       1  T1484

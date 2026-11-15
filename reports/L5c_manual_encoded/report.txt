@@ -1,0 +1,41 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-15T06:15:52+00:00
+Window (UTC): 2026-11-15T05:43:00 -> 2026-11-15T05:45:00
+Excluded rules: 86003
+Skipped: 0 malformed, 1423 outside window, 0 excluded-rule
+
+Total alerts: 21
+  Critical 2
+  High     1
+  Medium   1
+  Low      17
+
+Top rules:
+       7  rule 60137 (L3)  Windows User Logoff
+       6  rule 67027 (L3)  A process was created.
+       2  rule 92213 (L15)  Executable file dropped in folder commonly used by malware
+       2  rule 60106 (L3)  Windows Logon Success
+       1  rule 91816 (L4)  Powershell script querying system environment variables
+       1  rule 100100 (L10)  Multiple PowerShell discovery/recon activities detected on the same host within 2 minutes - possible host and account discovery (T1033/T1082/T1087).
+       1  rule 92057 (L12)  Powershell.exe spawned a powershell process which executed a base64 encoded command
+       1  rule 92052 (L4)  Windows command prompt started by an abnormal process
+
+Alerts per agent:
+      12  ws01
+       9  dc01
+
+Top source IPs:
+       2  ::1
+
+Top users:
+       6  dc01$
+       3  WS01$
+
+MITRE ATT&CK techniques:
+       2  T1105
+       2  T1078
+       2  T1082
+       1  T1033
+       1  T1087
+       1  T1059.001
+       1  T1059.003

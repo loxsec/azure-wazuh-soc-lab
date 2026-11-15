@@ -1,0 +1,56 @@
+WAZUH ALERT REPORT
+Generated (UTC): 2026-11-14T21:49:31+00:00
+Window (UTC): 2026-11-13T09:35:00 -> 2026-11-13T09:41:00
+Excluded rules: 86003
+Skipped: 0 malformed, 4775 outside window, 0 excluded-rule
+
+Total alerts: 48
+  Critical 0
+  High     0
+  Medium   1
+  Low      47
+
+Top rules:
+      14  rule 60137 (L3)  Windows User Logoff
+      13  rule 60106 (L3)  Windows Logon Success
+       9  rule 5710 (L5)  sshd: Attempt to login using a non-existent user
+       4  rule 67027 (L3)  A process was created.
+       2  rule 5402 (L3)  Successful sudo to ROOT executed.
+       2  rule 5501 (L3)  PAM: Login session opened.
+       1  rule 5712 (L10)  sshd: brute force trying to get access to the system. Non existent user.
+       1  rule 651 (L3)  Host Blocked by firewall-drop Active Response
+       1  rule 5502 (L3)  PAM: Login session closed.
+       1  rule 652 (L3)  Host Unblocked by firewall-drop Active Response
+
+Alerts per agent:
+      27  dc01
+      17  wazuh01
+       4  ws01
+
+Top source IPs:
+      12  <cloudshell-ip>
+       8  ::1
+       5  fe80::b8e2:57bb:6a4f:f9ff
+
+Top users:
+      27  dc01$
+       5  root
+       1  attacker3
+       1  attacker2
+       1  attacker1
+       1  attacker5
+       1  attacker4
+       1  attacker6
+       1  attacker7
+       1  attacker8
+       1  attacker9
+       1  attacker10
+       1  ws01$
+       1  LOCAL SERVICE
+
+MITRE ATT&CK techniques:
+      15  T1078
+       9  T1110.001
+       9  T1021.004
+       2  T1548.003
+       1  T1110

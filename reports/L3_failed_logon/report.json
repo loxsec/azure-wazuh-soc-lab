@@ -1,0 +1,121 @@
+{
+  "generated_utc": "2026-11-14T21:49:46+00:00",
+  "input": [
+    "/var/ossec/logs/alerts/2026/Nov/ossec-alerts-14.json"
+  ],
+  "window_utc": {
+    "since": "2026-11-14T21:19:00",
+    "until": "2026-11-14T21:21:00"
+  },
+  "excluded_rule_ids": [
+    "86003"
+  ],
+  "total_alerts": 88,
+  "skipped": {
+    "malformed_lines": 0,
+    "outside_window": 6900,
+    "excluded_rules": 0
+  },
+  "severity": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 86
+  },
+  "top_rules": [
+    {
+      "rule_id": "67027",
+      "level": 3,
+      "description": "A process was created.",
+      "count": 24
+    },
+    {
+      "rule_id": "60104",
+      "level": 5,
+      "description": "Windows audit failure event",
+      "count": 20
+    },
+    {
+      "rule_id": "92037",
+      "level": 3,
+      "description": "A net.exe connection to a remote resource was started by C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe",
+      "count": 20
+    },
+    {
+      "rule_id": "60122",
+      "level": 5,
+      "description": "Logon Failure - Unknown user or bad password",
+      "count": 18
+    },
+    {
+      "rule_id": "60106",
+      "level": 3,
+      "description": "Windows Logon Success",
+      "count": 2
+    },
+    {
+      "rule_id": "60137",
+      "level": 3,
+      "description": "Windows User Logoff",
+      "count": 2
+    },
+    {
+      "rule_id": "60204",
+      "level": 10,
+      "description": "Multiple Windows Logon Failures",
+      "count": 2
+    }
+  ],
+  "top_agents": [
+    [
+      "ws01",
+      44
+    ],
+    [
+      "dc01",
+      44
+    ]
+  ],
+  "top_source_ips": [
+    [
+      "10.0.0.6",
+      20
+    ],
+    [
+      "::1",
+      2
+    ]
+  ],
+  "top_users": [
+    [
+      "svc-test",
+      40
+    ],
+    [
+      "dc01$",
+      4
+    ],
+    [
+      "ws01$",
+      1
+    ]
+  ],
+  "mitre_techniques": [
+    [
+      "T1567",
+      20
+    ],
+    [
+      "T1531",
+      18
+    ],
+    [
+      "T1078",
+      2
+    ],
+    [
+      "T1110",
+      2
+    ]
+  ]
+}
