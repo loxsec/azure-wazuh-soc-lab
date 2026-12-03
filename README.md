@@ -12,7 +12,7 @@ Every number below comes from a per-window alert report (`reports/`) generated b
 | dc01 | Active Directory domain controller | Windows Server 2025 | agent 001 |
 | ws01 | Domain-joined endpoint | Windows Server 2019 | agent 002 |
 
-Telemetry on the Windows hosts: Sysmon, PowerShell script block logging (event 4104), process creation auditing (event 4688). Region: UK South. Single VNet, NSG restricted to my admin IP.
+Telemetry on the Windows hosts: Sysmon, PowerShell script block logging (event 4104), process creation auditing (event 4688). Region: UK South. Single VNet, NSG was restricted to my admin IP.
 
 ## Method: the attack ledger
 
